@@ -1,8 +1,8 @@
-# Morph-2-Vec (CAS 784 fork)
+# Morph-2-Vec
 
 This is a fork of the code for Gauthier, Breiss, Leonard & Chang (2025), *Emergent morpho-phonological representations in self-supervised speech models* (EMNLP 2025; PDF: `Project-Research-Paper_Morpho.pdf`). The original commits are by Jon Gauthier.
 
-It is used for a CAS 784 course project (Group 3). The fork adds three things:
+The fork adds three things:
 - **Windows support and memory fixes**, so the full pipeline runs on one desktop PC (32 GB RAM, 12 GB GPU);
 - **a reproduction of the paper's main results** for wav2vec2-base layer 8 on LibriSpeech `train-clean-100`;
 - **a past-tense pilot**: does the model represent English past tense ([t] / [d] / [ɪd], and irregular verbs) the way the paper found for -s?
